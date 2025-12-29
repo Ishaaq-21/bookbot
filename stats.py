@@ -1,6 +1,12 @@
 # Chapter 3 L 1
 
 
+def get_book_text(filepath_input): 
+    with open(filepath_input) as f: 
+        filecontent = f.read()
+    return filecontent
+
+
 def count_booktext_words(book_text) : 
     words_arr = book_text.split();
     total_words = len(words_arr)

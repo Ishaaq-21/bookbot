@@ -1,10 +1,7 @@
-from stats import count_booktext_words, count_chars_in_booktext, add_dict_to_arr, print_report
+from stats import count_booktext_words, count_chars_in_booktext, add_dict_to_arr, print_report, get_book_text
+import sys
 
 
-def get_book_text(filepath_input): 
-    with open(filepath_input) as f: 
-        filecontent = f.read()
-    return filecontent
 
 
 
